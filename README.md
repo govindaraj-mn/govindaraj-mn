@@ -1,6 +1,6 @@
 # Hi, I'm Govindaraj 👋
 
-**AI Engineer** focused on **LLM Applications, RAG Systems & Agentic Workflows**
+**AI Engineer** focused on **AI Engineer | RAG & LLM Applications | NLP | MLOps | Production AI Systems**
 
 I build practical AI systems that work in real environments — with proper evaluation, grounding, and production awareness.
 
