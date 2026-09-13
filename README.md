@@ -2,56 +2,81 @@
 
 ### AI Engineer | RAG & LLM Applications | NLP | MLOps | Production AI Systems
 
-I build practical, production-oriented AI systems with a focus on **LLM applications, Retrieval-Augmented Generation (RAG), NLP, evaluation, and MLOps**.
+I build **production-oriented AI systems** across LLM applications, Retrieval-Augmented Generation (RAG), NLP, evaluation, and MLOps.
 
-My approach is simple:
+My projects focus on more than making models work — I focus on **measuring performance, understanding failures, improving reliability, and deploying AI systems as production software.**
 
 > **Build → Measure → Analyze Failures → Improve → Deploy**
 
 ---
 
-## 🚀 Featured Work
+## 🚀 Featured Projects
 
 ### 🔎 RAG-Based Incident Intelligence Assistant
 
-End-to-end RAG system for retrieving and reasoning over incident knowledge.
+End-to-end **Retrieval-Augmented Generation system** for retrieving and reasoning over incident knowledge.
 
-**Pipeline:** Ingest → Chunk → Embed → Retrieve → Generate
+**Pipeline:**  
+Ingest → Chunk → Embed → Retrieve → Generate → Evaluate
 
-**Focus:**
-- Citation-grounded responses
-- Retrieval quality and evaluation
+**Key engineering work:**
+
+- Citation-grounded incident responses
+- Retrieval quality evaluation
 - Faithfulness / groundedness evaluation
 - Retrieval failure analysis
+- Benchmark-driven evaluation
+- Evidence-aware response generation
 - Production-oriented RAG architecture
+
+**Key learning:**  
+A reliable RAG system requires evaluating the **retrieval layer and evidence quality**, not simply measuring whether the LLM produces a plausible answer.
 
 ---
 
 ### 🤖 LLM-Powered AIOps Platform
 
-AI-assisted incident analysis combining statistical anomaly detection with LLM-powered explanations.
+AI-assisted incident analysis platform combining **statistical anomaly detection with LLM-powered reasoning and explanations**.
 
-**Focus:**
-- Prometheus metrics
+**Key capabilities:**
+
+- Prometheus metric ingestion
 - Statistical anomaly detection
 - Incident analysis
+- LLM-assisted investigation
 - Plain-English incident summaries
-- AI-assisted operations
+- AI-assisted operational workflows
+
+The project explores how traditional monitoring and statistical detection can be combined with LLMs to make operational data easier to investigate and understand.
 
 ---
 
-### ⚙️ Secure MLOps on AWS EKS
+### ⚙️ Secure MLOps Platform on AWS EKS
 
-Production-oriented ML infrastructure designed around automated deployment and security.
+Production-oriented MLOps infrastructure designed around **reproducible infrastructure, GitOps deployment, observability, and security**.
 
 **Stack:**
+
 - AWS EKS
 - Terraform
 - Kubernetes
 - Helm
 - ArgoCD
+- Prometheus
+- Grafana
+- Alertmanager
 - Trivy
 - Gitleaks
+
+**Key engineering work:**
+
+- Infrastructure-as-code with Terraform
+- GitOps-based deployment with ArgoCD
+- Environment-specific Helm configuration
+- Kubernetes-based ML workload deployment
+- Monitoring and alerting
+- Container and secret security scanning
+- Reproducible infrastructure
 
 ---
 
@@ -59,45 +84,53 @@ Production-oriented ML infrastructure designed around automated deployment and s
 
 Production-oriented NLP classification system for automated support-ticket triage.
 
-**Classification:** Incident • Problem • Request • Change
+**Classification:**  
+Incident • Problem • Request • Change
 
-**Champion Model:** TF-IDF + Linear SVM
+**Champion Model:**  
+**TF-IDF + Linear SVM**
 
-**Result:** **88.30% Accuracy | 88.83% Macro F1**
+**Benchmark Result:**  
+**88.30% Accuracy | 88.83% Macro F1**
 
-A key engineering finding was that the lightweight **TF-IDF + Linear SVM** approach outperformed the evaluated **DistilBERT + LoRA** approach on the benchmark dataset.
+One of the key engineering findings was that the lightweight **TF-IDF + Linear SVM** approach outperformed the evaluated **DistilBERT + LoRA** approach on the benchmark dataset.
 
-The system also includes:
+The project includes:
 
-- Feature engineering and model comparison
+- Feature engineering
+- Multiple model comparisons
+- Hyperparameter tuning
 - Error and failure analysis
 - FastAPI inference API
-- Docker
-- Kubernetes
-- Prometheus / Grafana
+- Docker containerization
+- Kubernetes deployment
+- Prometheus / Grafana observability
 - Automated testing
+
+**Key learning:**  
+More complex models do not automatically produce better results. On this dataset, a lightweight classical NLP approach provided the best combination of **performance, simplicity, speed, and deployability**.
 
 ---
 
 ## 🧠 Technical Focus
 
-**AI / Machine Learning**
+### AI / Machine Learning
 
 Python • NLP • Scikit-learn • Transformers • TF-IDF • Classification
 
-**LLM Engineering**
+### LLM Engineering
 
 LLMs • RAG • Embeddings • Vector Search • Prompt Engineering • LLM Evaluation • Grounding • Agentic Workflows
 
-**Backend & Data**
+### Backend & Data
 
 FastAPI • REST APIs • Pandas • NumPy • SQL
 
-**MLOps & Cloud**
+### MLOps & Cloud
 
 Docker • Kubernetes • AWS • EKS • Terraform • Helm • ArgoCD
 
-**Observability & Security**
+### Observability & Security
 
 Prometheus • Grafana • Alertmanager • Trivy • Gitleaks
 
@@ -106,20 +139,31 @@ Prometheus • Grafana • Alertmanager • Trivy • Gitleaks
 ## 🔬 Engineering Principles
 
 - **Measure before optimizing**
-- Prefer the simplest model that performs well
-- Evaluate retrieval before blaming generation
+- Prefer the **simplest solution that performs well**
+- Evaluate **retrieval before blaming generation**
 - Analyze failures instead of hiding them
-- Prioritize grounded and reliable AI outputs
+- Prioritize **grounded and reliable AI outputs**
 - Design systems for reproducibility and deployment
-- Treat AI systems as software systems, not just models
+- Treat AI systems as **software systems, not just models**
+- Use evaluation to drive engineering decisions
+
+---
+
+## 🎯 What I Build
+
+My work sits at the intersection of:
+
+**AI/ML → LLMs → RAG → Agentic Systems → MLOps → Production Engineering**
+
+I am particularly interested in building AI systems that are **measurable, reliable, observable, and deployable** rather than treating AI as a standalone model or API call.
 
 ---
 
 ## 📫 Connect
 
-- 💼 [LinkedIn](https://linkedin.com/in/govindaraj-mn)
-- 📧 [Email](mailto:govindarajmn7@gmail.com)
+- 💼 LinkedIn
+- 📧 Email
 
 ---
 
-⭐ Feel free to explore the repositories and engineering experiments below.
+⭐ Explore the repositories below to see the implementations, experiments, evaluations, and engineering decisions behind these projects.
