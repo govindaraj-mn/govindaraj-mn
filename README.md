@@ -1,10 +1,10 @@
 # Hi, I'm Govindaraj 👋
 
-### AI Engineer | RAG & LLM Applications | NLP | MLOps | Production AI Systems
+## AI Engineer | RAG & LLM Applications | NLP | MLOps | Production AI Systems
 
 I build **production-oriented AI systems** across LLM applications, Retrieval-Augmented Generation (RAG), NLP, evaluation, and MLOps.
 
-My projects focus on more than making models work — I focus on **measuring performance, understanding failures, improving reliability, and deploying AI systems as production software.**
+My work goes beyond making models work — I focus on **measuring performance, understanding failures, improving reliability, and deploying AI systems as production software.**
 
 > **Build → Measure → Analyze Failures → Improve → Deploy**
 
@@ -16,7 +16,7 @@ My projects focus on more than making models work — I focus on **measuring per
 
 End-to-end **Retrieval-Augmented Generation system** for retrieving and reasoning over incident knowledge.
 
-**Pipeline:**  
+**Pipeline:**
 Ingest → Chunk → Embed → Retrieve → Generate → Evaluate
 
 **Key engineering work:**
@@ -29,7 +29,7 @@ Ingest → Chunk → Embed → Retrieve → Generate → Evaluate
 - Evidence-aware response generation
 - Production-oriented RAG architecture
 
-**Key learning:**  
+**Key learning:**
 A reliable RAG system requires evaluating the **retrieval layer and evidence quality**, not simply measuring whether the LLM produces a plausible answer.
 
 ---
@@ -47,7 +47,7 @@ AI-assisted incident analysis platform combining **statistical anomaly detection
 - Plain-English incident summaries
 - AI-assisted operational workflows
 
-The project explores how traditional monitoring and statistical detection can be combined with LLMs to make operational data easier to investigate and understand.
+The project shows how traditional monitoring and statistical detection can be combined with LLMs to make operational data easier to investigate and understand.
 
 ---
 
@@ -80,20 +80,20 @@ Production-oriented MLOps infrastructure designed around **reproducible infrastr
 
 ---
 
-## 🏆 Production NLP: Support Ticket Intelligence
+## 🏆 Production NLP — Support Ticket Intelligence
 
 Production-oriented NLP classification system for automated support-ticket triage.
 
-**Classification:**  
-Incident • Problem • Request • Change
+**Classification:**
+Incident, Problem, Request, Change
 
-**Champion Model:**  
+**Champion Model:**
 **TF-IDF + Linear SVM**
 
-**Benchmark Result:**  
-**88.30% Accuracy | 88.83% Macro F1**
+**Benchmark Result:**
+**88.30% accuracy | 88.83% macro F1**
 
-One of the key engineering findings was that the lightweight **TF-IDF + Linear SVM** approach outperformed the evaluated **DistilBERT + LoRA** approach on the benchmark dataset.
+A key engineering finding: the lightweight **TF-IDF + Linear SVM** approach outperformed the evaluated **DistilBERT + LoRA** approach on the benchmark dataset.
 
 The project includes:
 
@@ -107,8 +107,8 @@ The project includes:
 - Prometheus / Grafana observability
 - Automated testing
 
-**Key learning:**  
-More complex models do not automatically produce better results. On this dataset, a lightweight classical NLP approach provided the best combination of **performance, simplicity, speed, and deployability**.
+**Key learning:**
+More complex models do not automatically produce better results. On this dataset, a lightweight classical NLP approach provided the best combination of **performance, simplicity, speed, and deployability.**
 
 ---
 
@@ -161,9 +161,9 @@ I am particularly interested in building AI systems that are **measurable, relia
 
 ## 📫 Connect
 
-- 💼 LinkedIn
-- 📧 Email
+- 💼 [LinkedIn](https://www.linkedin.com/in/govindaraj-mn)
+- 📧 [Email](mailto:govindarajmn7@gmail.com)
 
 ---
 
-⭐ Explore the repositories below to see the implementations, experiments, evaluations, and engineering decisions behind these projects.
+⭐ Explore the repositories below for implementations, experiments, evaluations, and engineering decisions behind these projects.
