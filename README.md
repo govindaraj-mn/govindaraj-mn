@@ -1,5 +1,7 @@
 # Hi, I'm Govindaraj 👋
 
+🌐 **Portfolio:** [govindaraj.vercel.app](https://govindaraj.vercel.app) — case studies, animated explainers and an AI assistant that answers questions about my work, with citations.
+
 ## AI Engineer | RAG & LLM Applications | NLP | MLOps | Production AI Systems
 
 I build **production-oriented AI systems** across LLM applications, Retrieval-Augmented Generation (RAG), NLP, evaluation, and MLOps.
